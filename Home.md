@@ -5,6 +5,12 @@
 3. ???
 4. Opintopisteitä
 
+## Ohjeita
+
+* [[Suunnitelman tekeminen|suunnitelma]]
+* [[Viikkoraportin kirjoittaminen|viikkoraportti]]
+* [[Testaaminen|testaaminen]]
+* [[Arvosteluperusteet|arvostelu]]
 
 # Aikataulu
 
