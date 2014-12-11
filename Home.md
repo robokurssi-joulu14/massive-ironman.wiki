@@ -5,12 +5,14 @@
 3. ???
 4. Opintopisteitä
 
+
 # Aikataulu
 
 * 16.12. klo 13-16 luokassa D122 Aloitusluento, **PAKOLLINEN!**
 * 19.12. klo 22 Ensimmäisen viikkoraportin ja suunnitelman deadline
 * 28.12. klo 24 Toisen viikon raportin deadline
 * 2.1. klo 22 Kolmannen viikon raportin deadline
+* 8-9.1. Demotilaisuudet
 * 11.1. klo 24 Lopullinen palautus, "miten meni noin niinku omasta mielestä"
 
 # Kurssin suorittaminen
