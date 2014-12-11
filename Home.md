@@ -12,6 +12,7 @@
 * [[Testaaminen|testaaminen]]
 * [[Arvosteluperusteet|arvostelu]]
 * [[Esimerkkiaiheita|esimerkit]]
+* [Git-ohje](http://javalabra.github.io/Javalabra2014-2/#/pages/ohjeet/Git-ohje.md)
 
 # Aikataulu
 
