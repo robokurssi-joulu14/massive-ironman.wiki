@@ -11,6 +11,7 @@
 * [[Viikkoraportin kirjoittaminen|viikkoraportti]]
 * [[Testaaminen|testaaminen]]
 * [[Arvosteluperusteet|arvostelu]]
+* [[Esimerkkiaiheita|esimerkit]]
 
 # Aikataulu
 
