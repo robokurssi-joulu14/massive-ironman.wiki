@@ -7,6 +7,7 @@
 
 ## Ohjeita
 
+* [[Ohjelmointiympäristö|ympäristö]]
 * [[Suunnitelman tekeminen|suunnitelma]]
 * [[Viikkoraportin kirjoittaminen|viikkoraportti]]
 * [[Testaaminen|testaaminen]]
