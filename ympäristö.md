@@ -1,5 +1,7 @@
 #RojbOS
 
+Jouko Strömmerin kasaama Linux distro, jolta löytyy kaikki tarvittava NXT:n ohjelmoinnin aloittamiseen.
+
 ##tikun luonti
 
 [rojbOS image (levynkuva)](http://www.cs.helsinki.fi/u/strommer/rojbos-uusitikku.img.gz)
@@ -73,3 +75,9 @@
 
 
 [Lähde](http://www.cs.helsinki.fi/u/strommer/robo13/yleiset/rojbos-tikku.txt)
+
+#LejOS
+
+[LejOS](http://www.lejos.org/) on pieni Java virtuaalikone, mikä pyörii NXT:llä. Kurssilla suositellaan LejOS:n ja Javan käyttöä robotin ohjelmoinnissa. RojbOS:sta löytyy valmiiksi asennettuna työkalut LejOS:ia varten, mikä säästää paljon aikaa työkalujen säätämiseltä varsinaisen työn tekemiseen.
+
+LejOS:n API:n dokumentaation löytää [TÄÄLTÄ](http://www.lejos.org/nxt/nxj/api/index.html). 
