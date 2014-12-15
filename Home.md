@@ -24,6 +24,12 @@
 * 8-9.1. Demotilaisuudet
 * 11.1. klo 24 Lopullinen palautus, "miten meni noin niinku omasta mielestä"
 
+# Ohjausajat
+
+* 17.12 klo 10-13 luokassa B221. Klo 13-16 luokassa BK107
+* 18.12 klo 10-16 luokassa B221
+* 19.12 klo 10-14 luokassa B221. Klo 14-16 luokassa BK107
+
 # Kurssin suorittaminen
 
 Kukin osallistuja tekee oman robottinsa. Ryhmätyö on mahdollista, jos aihepiiri sen sallii.
