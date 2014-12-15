@@ -26,9 +26,11 @@
 
 # Ohjausajat
 
+Ensimmäisellä viikolla ohjausta on saatavilla seuraavasti: 
 * 17.12 klo 10-13 luokassa B221. Klo 13-16 luokassa BK107
 * 18.12 klo 10-16 luokassa B221
 * 19.12 klo 10-14 luokassa B221. Klo 14-16 luokassa BK107
+
 
 # Kurssin suorittaminen
 
