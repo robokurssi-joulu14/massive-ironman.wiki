@@ -18,8 +18,8 @@ Jouko Strömmerin kasaama Linux distro, jolta löytyy kaikki tarvittava NXT:n oh
 ###VirtualBox
 - pura image
 - muuta image VirtualBoxin ymmärtämään muotoon: 'VBoxManage convertfromraw --format VDI [filename].img [filename].vdi'
--lisää VirtualBoxiin uusi kone ja käytä levynä edellisessä kohdassa luotua vdi-tiedostoa
--nyt voit ajaa RojbOS:a virtuaalikoneessa
+- lisää VirtualBoxiin uusi kone ja käytä levynä edellisessä kohdassa luotua vdi-tiedostoa
+- nyt voit ajaa RojbOS:a virtuaalikoneessa
 
 ###Windows (ei testattu)
 - pura image (7-zip, winrar tms.)
