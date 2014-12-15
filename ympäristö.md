@@ -71,3 +71,5 @@
   if=-parametriin laitetaan alkuperäisen tikun laitenimi, esim /dev/sda (huom.
   mahdolliset muutokset, omat tiedostot yms. kloonataan myös)
 
+
+[Lähde](http://www.cs.helsinki.fi/u/strommer/robo13/yleiset/rojbos-tikku.txt)
