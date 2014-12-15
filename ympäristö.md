@@ -4,7 +4,7 @@ Jouko Strömmerin kasaama Linux distro, jolta löytyy kaikki tarvittava NXT:n oh
 
 ##tikun luonti
 
-[rojbOS image (levynkuva)](http://www.cs.helsinki.fi/u/strommer/rojbos-uusitikku.img.gz)
+[rojbOS image (levynkuva)](www.cs.helsinki.fi/u/strommer/rojbos/rojbos-4g-usb-image.img.gz)
 
 - vaatii 4GB tai suuremman USB-tikun
 - image on pakattu (.gz)
