@@ -15,6 +15,12 @@
 * [[Esimerkkiaiheita|esimerkit]]
 * [Git-ohje](http://javalabra.github.io/Javalabra2014-2/#/pages/ohjeet/Git-ohje.md)
 
+# Viikottaiset palautukset
+
+Jokaisen on palautettava viikottain viikkoraportti ([[ohjeet|viikkoraportti]]), ensimmäisellä viikolla myös suunnitelma ([[ohjeet|suunnitelma]]) ja viimeisen viikon jälkeen lopullinen dokumentaatio.
+
+Viikkopalautukset tehdään GitHubin Pull Request -toiminnolla. Jotta saat palautukset toimimaan, tulee oman repositoriosi olla fork tästä repositoriosta! Tee pull request menemällä oman forkkisi etusivulle ja valitsemalla oikealta Pull Requests. Laita otsikoksi esim. "Viikko 1 palautus".
+
 # Aikataulu
 
 * 16.12. klo 13-16 luokassa D122 Aloitusluento, **PAKOLLINEN!**
