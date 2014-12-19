@@ -21,6 +21,10 @@ Jokaisen on palautettava viikottain viikkoraportti ([[ohjeet|viikkoraportti]]), 
 
 Viikkopalautukset tehdään GitHubin Pull Request -toiminnolla. Jotta saat palautukset toimimaan, tulee oman repositoriosi olla fork tästä repositoriosta! Tee pull request menemällä oman forkkisi etusivulle ja valitsemalla oikealta Pull Requests. Laita otsikoksi esim. "Viikko 1 palautus".
 
+## Hups, en tehnyt forkkia, vaan kokonaan erillisen repon
+
+Ei hätää, lähetä jollekin ohjaajalle sähköpostia pull requestin sijaan. Laita kuitenkin kaikki dokumentaatio GitHubiin, sen paikka ei ole sähköpostissa!
+
 # Aikataulu
 
 * 16.12. klo 13-16 luokassa D122 Aloitusluento, **PAKOLLINEN!**
