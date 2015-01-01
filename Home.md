@@ -36,7 +36,7 @@ Ei hätää, lähetä jollekin ohjaajalle sähköpostia pull requestin sijaan. L
 
 # Ohjausajat
 
-* 29.12.-31.12. klo 10-15 BK107
+* 2.1. klo 10-15 BK107
 
 # Kurssin suorittaminen
 
