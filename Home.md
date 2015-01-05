@@ -13,6 +13,7 @@
 * [[Testaaminen|testaaminen]]
 * [[Arvosteluperusteet|arvostelu]]
 * [[Esimerkkiaiheita|esimerkit]]
+* [Esimerkkidokumentti](http://www.cs.helsinki.fi/u/jgpyykko/esimerkkidokumentti.pdf)
 * [Git-ohje](http://javalabra.github.io/Javalabra2014-2/#/pages/ohjeet/Git-ohje.md)
 
 # Viikottaiset palautukset
