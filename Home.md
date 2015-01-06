@@ -40,6 +40,15 @@ Ei hätää, lähetä jollekin ohjaajalle sähköpostia pull requestin sijaan. L
 * 5.1. klo 10-15 BK107
 * 7.1. klo 10-15 BK107
 
+#Demot
+
+Demotilaisuudet pidetään luokassa BK107 8.1. - 9.1. Merkitse itsellesi sopiva aika: http://doodle.com/a8gynim8chg8rr2d
+
+Muutama ohje: 
+* Yhden demon kesto on 5-10 minuuttia. Pidä siis esityksesi tiiviinä. 
+* Demon päätarkoitus on esitellä robotin toimintaa, ei koodia. 
+* Valmistele esityksesi siten, ettei mene turhaa aikaa paikan päällä säätämiseen. 
+
 # Kurssin suorittaminen
 
 Kukin osallistuja tekee oman robottinsa. Ryhmätyö on mahdollista, jos aihepiiri sen sallii.
