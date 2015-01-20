@@ -5,6 +5,9 @@
 3. ???
 4. Opintopisteitä
 
+## Lopullinen arvostelu
+löytyy laitoksen intranetistä: https://www.cs.helsinki.fi/i/takeinan/robolabra_pisteet.pdf
+
 ## Ohjeita
 
 * [[Ohjelmointiympäristö|ympäristö]]
